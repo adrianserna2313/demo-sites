@@ -1,0 +1,9 @@
+(function(){var h=document.querySelector('header.nav');addEventListener('scroll',function(){h.classList.toggle('scrolled',scrollY>8)},{passive:true});
+var m=document.querySelector('.menu'),l=document.querySelector('.links');if(m)m.addEventListener('click',function(){var o=l.classList.toggle('open');m.setAttribute('aria-expanded',o)});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el,i){el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
+var f=document.querySelector('form[data-form]');if(!f)return;var st=f.querySelector('.status');
+f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);var key=d.get('access_key')||'';
+ if(String(key).indexOf('REPLACE')===0){var body='Name: '+d.get('name')+'\nPhone: '+d.get('phone')+'\nEmail: '+d.get('email')+'\nFence type: '+d.get('fence_type')+'\nApprox. length: '+d.get('length')+'\n\n'+d.get('message');
+  st.className='status show';st.innerHTML='<b>Demo mode:</b> this form is not connected to a form service yet, so nothing was sent. <a href="mailto:Gcfencing.970@gmail.com?subject='+encodeURIComponent('Fence estimate request')+'&body='+encodeURIComponent(body)+'">Email these details to G&amp;C instead</a> or call <a href="tel:+19703092041">(970) 309-2041</a>.';return}
+ st.className='status show';st.textContent='Sending...';fetch('https://api.web3forms.com/submit',{method:'POST',body:d}).then(function(r){return r.json()}).then(function(j){st.textContent=j.success?'Thanks! Your request was sent. G&C Fencing will get back to you.':'Sorry, something went wrong. Please call (970) 309-2041.';if(j.success)f.reset()}).catch(function(){st.textContent='Sorry, something went wrong. Please call (970) 309-2041.'})});})();
