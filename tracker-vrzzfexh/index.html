@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Outreach Tracker</title>
+<meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Outreach">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f6f7f9; --card: #ffffff; --text: #16181d; --muted: #5b6170;
+    --border: #e3e6eb; --accent: #1f6feb; --chip: #eef3fb; --status-bg: #fff4d6; --status-fg: #7a5300;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1115; --card: #181b21; --text: #eef0f4; --muted: #9aa1ad;
+      --border: #2a2e37; --accent: #6aa6ff; --chip: #1f2735; --status-bg: #3a2f12; --status-fg: #f2c75c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 20px 16px 40px; }
+  header h1 { font-size: 26px; margin: 8px 0 4px; letter-spacing: -0.01em; }
+  header p { margin: 0 0 8px; color: var(--muted); font-size: 14px; }
+  h2 { font-size: 18px; margin: 28px 0 4px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 14px 14px 12px; margin: 0 0 10px;
+  }
+  .name { font-weight: 600; font-size: 17px; }
+  .town { color: var(--muted); font-weight: 400; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .status {
+    display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px;
+    background: var(--status-bg); color: var(--status-fg); white-space: nowrap;
+  }
+  .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .links a {
+    display: inline-block; padding: 7px 12px; border-radius: 10px; background: var(--chip);
+    color: var(--accent); text-decoration: none; font-size: 15px; font-weight: 500;
+  }
+  .links a.primary { background: var(--accent); color: #fff; }
+  .price { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--border); }
+  .price:last-of-type { border-bottom: 0; }
+  .price b { white-space: nowrap; }
+  .note { color: var(--muted); font-size: 14px; margin: 10px 0 0; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 28px; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Outreach Tracker</h1>
+    <p>Demo website outreach for Colorado businesses.</p>
+  </header>
+
+  <section>
+    <h2>Upgrade track</h2>
+    <p class="meta">Sent Dec 14, 2026 at 9:19 AM MT</p>
+
+    <div class="card">
+      <div class="row"><div class="name">Landmark Surveying &amp; Mapping <span class="town">&middot; Salida</span></div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links">
+        <a class="primary" href="../landmark-surveying-salida-co/compare/">Compare</a>
+        <a href="../landmark-surveying-salida-co/">Tier 1</a>
+        <a href="../landmark-surveying-salida-co/tier-2/">Tier 2</a>
+        <a href="../landmark-surveying-salida-co/tier-3/">Tier 3</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="row"><div class="name">Power To The People Electric <span class="town">&middot; Fraser</span></div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links">
+        <a class="primary" href="../power-to-the-people-electric-fraser-co/compare/">Compare</a>
+        <a href="../power-to-the-people-electric-fraser-co/">Tier 1</a>
+        <a href="../power-to-the-people-electric-fraser-co/tier-2/">Tier 2</a>
+        <a href="../power-to-the-people-electric-fraser-co/tier-3/">Tier 3</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="row"><div class="name">Shepard Plumbing &amp; Heating</div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links">
+        <a class="primary" href="../shepard-plumbing-heating-co/compare/">Compare</a>
+        <a href="../shepard-plumbing-heating-co/">Tier 1</a>
+        <a href="../shepard-plumbing-heating-co/tier-2/">Tier 2</a>
+        <a href="../shepard-plumbing-heating-co/tier-3/">Tier 3</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="row"><div class="name">Bavarian Bakery <span class="town">&middot; Longmont</span></div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links">
+        <a class="primary" href="../bavarian-bakery-longmont-co/compare/">Compare</a>
+        <a href="../bavarian-bakery-longmont-co/">Tier 1</a>
+        <a href="../bavarian-bakery-longmont-co/tier-2/">Tier 2</a>
+        <a href="../bavarian-bakery-longmont-co/tier-3/">Tier 3</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>No-website track, batch 5</h2>
+    <p class="meta">Sent Dec 14, 2026 at 8:19 AM MT</p>
+
+    <div class="card">
+      <div class="row"><div class="name">Joe's Lock &amp; Key <span class="town">&middot; Dillon</span></div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links">
+        <a href="../joes-lock-key-dillon-co/">Tier 1</a>
+        <a href="../joes-lock-key-dillon-co/tier-2/">Tier 2</a>
+        <a href="../joes-lock-key-dillon-co/tier-3/">Tier 3</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="row"><div class="name">Cortez Towing <span class="town">&middot; Denver</span></div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links">
+        <a href="../cortez-towing-denver-co/">Tier 1</a>
+        <a href="../cortez-towing-denver-co/tier-2/">Tier 2</a>
+        <a href="../cortez-towing-denver-co/tier-3/">Tier 3</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="row"><div class="name">Suk's Salon at 1013 <span class="town">&middot; Longmont</span></div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links">
+        <a href="../suks-salon-longmont-co/">Tier 1</a>
+        <a href="../suks-salon-longmont-co/tier-2/">Tier 2</a>
+        <a href="../suks-salon-longmont-co/tier-3/">Tier 3</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="row"><div class="name">Saira's Tailoring Boutique <span class="town">&middot; Littleton</span></div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links">
+        <a href="../sairas-tailoring-boutique-littleton-co/">Tier 1</a>
+        <a href="../sairas-tailoring-boutique-littleton-co/tier-2/">Tier 2</a>
+        <a href="../sairas-tailoring-boutique-littleton-co/tier-3/">Tier 3</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Earlier outreach</h2>
+    <p class="meta">Sent earlier (before Dec 14, 2026)</p>
+
+    <div class="card">
+      <div class="row"><div class="name">G&amp;C Fencing <span class="town">&middot; Parachute</span></div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links">
+        <a href="../gc-fencing-parachute-co/">Tier 1</a>
+        <a href="../gc-fencing-parachute-co/tier-2/">Tier 2 showcase</a>
+        <a href="../gc-fencing-parachute-co/tier-3/">Tier 3 showcase</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="row"><div class="name">Convenient Handyman <span class="town">&middot; Glenwood Springs</span></div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links"><a href="../convenient-handyman-services-glenwood-springs-co/">Tier 1</a></div>
+    </div>
+
+    <div class="card">
+      <div class="row"><div class="name">Roaring Fork Marble &amp; Granite <span class="town">&middot; Glenwood Springs</span></div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links"><a href="../roaring-fork-marble-granite-glenwood-springs-co/">Tier 1</a></div>
+    </div>
+
+    <div class="card">
+      <div class="row"><div class="name">Medallion Landscape <span class="town">&middot; Glenwood Springs</span></div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links"><a href="../medallion-landscape-irrigation-glenwood-springs-co/">Tier 1</a></div>
+    </div>
+
+    <div class="card">
+      <div class="row"><div class="name">All Valley Auto &amp; Diesel <span class="town">&middot; Buena Vista</span></div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links"><a href="../all-valley-auto-diesel-buena-vista-co/">Tier 1</a></div>
+    </div>
+
+    <div class="card">
+      <div class="row"><div class="name">Midgard Plumbing &amp; Heating <span class="town">&middot; Castle Rock</span></div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links"><a href="../midgard-plumbing-heating-castle-rock-co/">Tier 1</a></div>
+    </div>
+
+    <div class="card">
+      <div class="row"><div class="name">Hefty &amp; Sons <span class="town">&middot; Pueblo</span></div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links"><a href="../hefty-sons-welding-repair-pueblo-co/">Tier 1</a></div>
+    </div>
+
+    <div class="card">
+      <div class="row"><div class="name">Remco Electric <span class="town">&middot; Parker</span></div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links"><a href="../remco-electric-parker-co/">Tier 1</a></div>
+    </div>
+
+    <div class="card">
+      <div class="row"><div class="name">San Jose Bakery <span class="town">&middot; Grand Junction</span></div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links"><a href="../san-jose-bakery-grand-junction-co/">Tier 1</a></div>
+    </div>
+
+    <div class="card">
+      <div class="row"><div class="name">Bear Creek Nails <span class="town">&middot; Lakewood</span></div><span class="status">Sent, awaiting reply</span></div>
+      <div class="links"><a href="../bear-creek-nails-lakewood-co/">Tier 1</a></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tier pricing cheat sheet</h2>
+    <div class="card">
+      <div class="price"><span><b>Tier 1</b> &middot; one-page starter</span><span>$300&ndash;$750</span></div>
+      <div class="price"><span><b>Tier 2</b> &middot; multi-page professional</span><span>$1,200&ndash;$2,500 + $35&ndash;$75/mo</span></div>
+      <div class="price"><span><b>Tier 3</b> &middot; premium interactive</span><span>$3,000&ndash;$5,500 + $75&ndash;$150/mo</span></div>
+      <p class="note">Forms need a Web3Forms key. Tier 3 booking needs the client's own Cal.com or Calendly account.</p>
+    </div>
+  </section>
+
+  <footer>Replies are tracked separately.</footer>
+</main>
+</body>
+</html>
